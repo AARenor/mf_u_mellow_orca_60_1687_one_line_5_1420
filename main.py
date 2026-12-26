@@ -8,7 +8,7 @@ TEXT = "Ring once more and I’m putting you in the drawer with the dead batteri
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output")
 
 
 def main() -> None:
